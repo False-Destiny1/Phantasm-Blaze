@@ -1,0 +1,68 @@
+{
+    "name": "Meadow of Lost Souls",
+    "background_color": [10, 10, 30],
+    "spawns": [
+        {"frame": 60,   "type": "small", "x": 300,  "y": -40, "vx": 0,   "vy": 2.0, "behavior": "straight"},
+        {"frame": 90,   "type": "small", "x": 500,  "y": -40, "vx": 0,   "vy": 2.0, "behavior": "straight"},
+        {"frame": 120,  "type": "small", "x": 700,  "y": -40, "vx": 0,   "vy": 2.0, "behavior": "straight"},
+        {"frame": 150,  "type": "small", "x": 400,  "y": -40, "vx": 1.0, "vy": 1.5, "behavior": "curve"},
+        {"frame": 150,  "type": "small", "x": 800,  "y": -40, "vx": -1.0,"vy": 1.5, "behavior": "curve"},
+
+        {"frame": 300,  "type": "medium", "x": 640,  "y": -50, "vx": 0,   "vy": 1.0, "behavior": "hover", "phase_duration": 300},
+
+        {"frame": 420,  "type": "small", "x": 200,  "y": -40, "vx": 0.5, "vy": 2.5, "behavior": "straight"},
+        {"frame": 430,  "type": "small", "x": 400,  "y": -40, "vx": 0.3, "vy": 2.5, "behavior": "straight"},
+        {"frame": 440,  "type": "small", "x": 600,  "y": -40, "vx": -0.3,"vy": 2.5, "behavior": "straight"},
+        {"frame": 450,  "type": "small", "x": 800,  "y": -40, "vx": -0.5,"vy": 2.5, "behavior": "straight"},
+        {"frame": 460,  "type": "small", "x": 1000, "y": -40, "vx": -0.8,"vy": 2.5, "behavior": "straight"},
+
+        {"frame": 600,  "type": "medium", "x": 300,  "y": -50, "vx": 0,   "vy": 1.0, "behavior": "hover", "phase_duration": 300},
+        {"frame": 660,  "type": "medium", "x": 900,  "y": -50, "vx": 0,   "vy": 1.0, "behavior": "hover", "phase_duration": 300},
+
+        {"frame": 800,  "type": "small", "x": 200,  "y": -40, "vx": 1.5, "vy": 1.0, "behavior": "chase"},
+        {"frame": 800,  "type": "small", "x": 1000, "y": -40, "vx": -1.5,"vy": 1.0, "behavior": "chase"},
+        {"frame": 830,  "type": "small", "x": 400,  "y": -40, "vx": 1.0, "vy": 1.0, "behavior": "chase"},
+        {"frame": 830,  "type": "small", "x": 800,  "y": -40, "vx": -1.0,"vy": 1.0, "behavior": "chase"},
+
+        {"frame": 960,  "type": "large", "x": 640,  "y": -60, "vx": 0,   "vy": 0.8, "behavior": "hover", "phase_duration": 400},
+
+        {"frame": 1100, "type": "medium", "x": 300,  "y": -50, "vx": 0,   "vy": 1.0, "behavior": "hover", "phase_duration": 250},
+        {"frame": 1100, "type": "medium", "x": 640,  "y": -50, "vx": 0,   "vy": 1.0, "behavior": "hover", "phase_duration": 250},
+        {"frame": 1100, "type": "medium", "x": 980,  "y": -50, "vx": 0,   "vy": 1.0, "behavior": "hover", "phase_duration": 250},
+
+        {"frame": 1300, "type": "small", "x": 100,  "y": -40, "vx": 2.0, "vy": 2.0, "behavior": "straight"},
+        {"frame": 1310, "type": "small", "x": 300,  "y": -40, "vx": 1.5, "vy": 2.0, "behavior": "straight"},
+        {"frame": 1320, "type": "small", "x": 500,  "y": -40, "vx": 1.0, "vy": 2.0, "behavior": "straight"},
+        {"frame": 1330, "type": "small", "x": 700,  "y": -40, "vx": -1.0,"vy": 2.0, "behavior": "straight"},
+        {"frame": 1340, "type": "small", "x": 900,  "y": -40, "vx": -1.5,"vy": 2.0, "behavior": "straight"},
+        {"frame": 1350, "type": "small", "x": 1100, "y": -40, "vx": -2.0,"vy": 2.0, "behavior": "straight"}
+    ],
+    "boss": {
+        "x": 640,
+        "y": -80,
+        "phases": [
+            {
+                "hp": 200,
+                "spell_card": "Magic Sign: Stardust Reverie",
+                "pattern": {
+                    "pattern_type": "spiral",
+                    "bullet_speed": 2.5,
+                    "bullet_count": 10,
+                    "rotation_speed": 2.0,
+                    "interval": 15
+                }
+            },
+            {
+                "hp": 300,
+                "spell_card": "Dream Sign: Phantasm Shower",
+                "pattern": {
+                    "pattern_type": "fan",
+                    "bullet_speed": 3.0,
+                    "bullet_count": 15,
+                    "spread_angle": 150.0,
+                    "interval": 20
+                }
+            }
+        ]
+    }
+}
